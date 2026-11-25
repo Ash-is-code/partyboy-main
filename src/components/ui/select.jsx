@@ -1,6 +1,6 @@
 import { forwardRef } from "react";
 import { cn } from "@/lib/cn"
-import { fieldClass } from "./input";
+import { fieldClass } from "./Input";
 
 export const Select = forwardRef(function Select({label, error, options, className, id, ...props}, ref){
     const autoId = useId();

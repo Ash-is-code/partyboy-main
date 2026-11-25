@@ -1,5 +1,5 @@
 import { cn } from "@/lib/cn";
-import { Card } from "./card";
+import { Card } from "./Card";
 
 const VALUE_TONES = { default: "text-ink", danger: "text-red-700", success: "text-leaf-600"}
 
