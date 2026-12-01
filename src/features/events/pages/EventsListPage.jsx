@@ -1,7 +1,7 @@
 import { PartyPopper, Plus } from "lucide-react";
-import { Button } from "@/components/ui/Button";
-import { Modal } from "@/components/ui/Modal";
-import { PageHeader } from "@/components/ui/PageHeader";
+import { Button } from "@/components/ui/button";
+import { Modal } from "@/components/ui/modal";
+import { PageHeader } from "@/components/ui/pageheader";
 import { EmptyState } from "@/components/feedback/EmptyState";
 import { ResourceBoundary } from "@/components/feedback/ResourceBoundary";
 import { useFormModal } from "@/hooks/useFormModal";

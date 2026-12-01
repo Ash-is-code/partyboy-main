@@ -15,7 +15,9 @@ export function PaymentTable({ payments, onEdit, onDelete, onTogglePaid }) {
         <tr key={p.id}>
           <Td className="font-semibold">{p.label}</Td>
           <Td>
-            <Badge tone={p.direction === "incoming" ? "success" : "brand"}>{DIRECTION[p.direction].label}</Badge>
+            <Badge tone={p.direction === "incoming" ? "success" : "brand"}>
+              {DIRECTION[p.direction]?.label ?? p.direction ?? "Unknown"}
+            </Badge>
           </Td>
           <Td className="font-semibold">{formatNaira(p.amount)}</Td>
           <Td>{formatDate(p.dueDate)}</Td>
